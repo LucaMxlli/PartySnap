@@ -2,6 +2,10 @@
 
 A dead-simple web app for your party: guests scan a QR code, tap **"Take a photo"** (the phone camera opens right away), and the photo instantly lands in a **live gallery** that everyone can see. Videos work too. All files are saved **straight to your own PC** — unlimited (as much as your disk holds), free, no cloud account needed.
 
+<p align="center">
+  <img src="docs/preview.svg" alt="PartySnap UI preview" width="320">
+</p>
+
 Stack: Next.js (App Router) · TypeScript · Tailwind CSS · local folder storage.
 
 ---
